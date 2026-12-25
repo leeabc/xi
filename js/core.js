@@ -102,6 +102,9 @@ XI.stepBreath = (dt, limit) => {
   if (cur && !on && B.b === 0) { cur.down.push(0); close(); }
 };
 
+/* 只在標點後換行。Safari 的 keep-all 不認標點，所以直接把位置標出來 */
+XI.brk = s => s.replace(/([，。、：；？！」』）])(?![，。、：；？！」』）])/g, '$1<wbr>');
+
 const NUM = '〇一二三四五六七八九';
 /* 十以上百以下用中文數字，其餘給阿拉伯數字 */
 XI.han = n => n < 10 ? NUM[n] : n < 20 ? '十' + (n % 10 ? NUM[n % 10] : '') : n < 100 ? NUM[n / 10 | 0] + '十' + (n % 10 ? NUM[n % 10] : '') : String(n);

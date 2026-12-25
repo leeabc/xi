@@ -4,6 +4,8 @@ const { clamp, ss, ease } = XI.u;
 const V = XI.view, I = XI.input, B = XI.breath, W = XI.worlds, G = XI.gl, S = XI.sound, P = XI.points, rec = XI.rec, D = XI.data;
 const $ = id => document.getElementById(id), born = performance.now();
 
+for (const e of document.querySelectorAll('.tx p:not(:has(button)),.steps p,.cap2,.note')) e.innerHTML = XI.brk(e.innerHTML);
+
 /* ── 靜態圖 ── */
 $('g-zi').setAttribute('d', XI.glyph.zi); $('g-xin').setAttribute('d', XI.glyph.xin);
 
@@ -110,8 +112,8 @@ function ring(g, cx, cy, R) {
   g.save(); g.fillStyle = '#ff461f'; g.beginPath(); g.arc(cx, cy, R * .026, 0, Math.PI * 2); g.fill(); g.restore();
 }
 function ending() {
-  $('log').replaceChildren(...lines().map(t => { const li = document.createElement('li'); li.textContent = t; return li; }));
-  $('ji-p').textContent = rec.breaths.length ? `這一頁裡每一次漲和跌，都是你的手。你待了 ${span((performance.now() - born) / 1000)}。` : `這裡先放一口標準的氣。你待了 ${span((performance.now() - born) / 1000)}。`;
+  $('log').replaceChildren(...lines().map(t => { const li = document.createElement('li'); li.innerHTML = XI.brk(t); return li; }));
+  XI.say('ji-p', (rec.breaths.length ? '這一頁裡每一次漲和跌，都是你的手。' : '這裡先放一口標準的氣。') + `你待了 ${span((performance.now() - born) / 1000)}。`);
   const g = $('you').getContext('2d'); g.clearRect(0, 0, 1000, 1000); g.fillStyle = '#fff'; ring(g, 500, 500, 490);
 }
 $('save').onclick = () => {

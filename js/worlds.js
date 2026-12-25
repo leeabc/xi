@@ -6,7 +6,7 @@ const V = XI.view, I = XI.input, B = XI.breath, D = XI.data, rec = XI.rec, TAU =
 const $ = id => document.getElementById(id);
 const ease = XI.u.ease = (a, b, k, dt) => a + (b - a) * (1 - Math.exp(-k * dt));
 const fmt = n => Math.round(n).toLocaleString('en-US');
-const say = XI.say = (id, s) => { const e = $(id); if (e._s !== s) { e._s = s; e.innerHTML = s; } };
+const say = XI.say = (id, s) => { const e = $(id); if (e._s !== s) { e._s = s; e.innerHTML = XI.brk(s); } };
 const set = (o, t, ...v) => { o.t = t; o.v.fill(0); for (let i = 0; i < v.length; i++) o.v[i] = v[i]; };
 const W = XI.worlds = {};
 
