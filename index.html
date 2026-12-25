@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>息　道在一呼一吸之間</title>
+<meta name="description" content="人群、股市、金融、國家，是同一口氣。按住，吸氣。">
+<meta name="theme-color" content="#080607">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://leeabc.github.io/xi/">
+<meta property="og:title" content="息　道在一呼一吸之間">
+<meta property="og:description" content="人群、股市、金融、國家，是同一口氣。按住，吸氣。">
+<meta property="og:image" content="https://leeabc.github.io/xi/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23080607'/%3E%3Cpath d='M16 1a15 15 0 0 1 0 30 7.5 7.5 0 0 1 0-15 7.5 7.5 0 0 0 0-15z' fill='%23efefec'/%3E%3Ccircle cx='16' cy='8.5' r='2.4' fill='%23ff461f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="ink" aria-hidden="true"></canvas>
+
+<header id="bar">
+  <p id="where"></p>
+  <button id="snd" type="button" aria-pressed="true"><span>有聲</span></button>
+  <button id="moon" type="button" aria-expanded="false" aria-controls="nav" aria-label="目錄">
+    <svg viewBox="-16 -16 32 32" width="30" height="30" aria-hidden="true">
+      <circle r="14" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <path id="moonlit" fill="currentColor"/>
+    </svg>
+  </button>
+</header>
+
+<main id="main">
+
+<!-- ───────────── 一息 ───────────── -->
+
+<section class="sec pinned" id="breath" data-ch="一息" data-f="breath" style="--n:1.7">
+  <div class="pin">
+    <h1 class="sr">息：道在一呼一吸之間</h1>
+    <p class="big" id="cue0" aria-live="polite">按住，吸氣。</p>
+    <p class="small" id="cue0s">滑鼠、手指、空白鍵都可以。請真的吸一口氣。</p>
+    <p class="down" id="down" aria-hidden="true"><span>往下</span></p>
+  </div>
+</section>
+
+<section class="sec beat" id="fan" data-f="still">
+  <div class="tx l">
+    <h2 class="say"><b>吸到極處，</b><b>就會吐。</b></h2>
+    <p>你每天做兩萬多次，沒有學過，也沒有失敗過。漲到頂就回頭，空到底就再滿。</p>
+    <p>老子說，他不知道這件事叫什麼名字，勉強稱它為「道」。</p>
+  </div>
+  <blockquote class="jing"><p>反者道之動。</p><cite>老子　四十章</cite></blockquote>
+</section>
+
+<section class="sec beat" id="zi" data-f="lung">
+  <figure class="glyph" aria-label="息">
+    <svg viewBox="0 -880 1000 1000" aria-hidden="true"><path id="g-zi"/><path id="g-xin"/></svg>
+  </figure>
+  <div class="tx zi">
+    <p>上面是「自」，畫的是鼻子。下面是「心」。</p>
+    <p>《說文解字》：「息，喘也。从心，从自。」</p>
+    <h2 class="say"><b>古人把一口氣，</b><b>寫成一個字。</b></h2>
+    <p>然後用同一個字，寫下了世界怎麼運轉。</p>
+  </div>
+</section>
+
+<section class="sec pinned" id="ci" data-f="lung" style="--n:4.6">
+  <div class="pin">
+    <div class="word" aria-hidden="true"><span id="ci-a">氣</span><span>息</span></div>
+    <div class="steps" id="ci-s">
+      <div><p class="who">你</p><p class="say">進來，出去。</p></div>
+      <div><p class="who">人群</p><p class="say"><b>息息相關。</b><b>你的這一口，</b><b>牽著旁邊那個人</b><b>的下一口。</b></p></div>
+      <div><p class="who">股市</p><p class="say"><b>消是退，</b><b>息是長。</b><b>漲跌本身，</b><b>就叫消息。</b></p></div>
+      <div><p class="who">金融</p><p class="say"><b>債也會呼吸。</b><b>你停了，</b><b>它不停。</b></p></div>
+      <div><p class="who">國家</p><p class="say"><b>讓人喘口氣，</b><b>叫作休養生息。</b></p></div>
+      <div><p class="who">道</p><p class="say">生生不息。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec beat" id="xiong" data-f="chests">
+  <div class="tx l up">
+    <h2 class="say"><b>四門學問，</b><b>同一口氣。</b></h2>
+    <p>人群、股市、金融、國家，是同一口氣，在四個大小不同的胸腔裡進出。看懂一個，就看懂四個。</p>
+  </div>
+  <blockquote class="jing"><p><b>天地之間，</b><b>其猶橐籥乎？</b><b>虛而不屈，</b><b>動而愈出。</b></p><cite>老子　五章　橐籥是風箱</cite></blockquote>
+  <div id="chlab" aria-hidden="true"><span>人群</span><span>股市</span><span>金融</span><span>國家</span></div>
+</section>
+
+<!-- ───────────── 人群 ───────────── -->
+
+<section class="sec pinned" id="yi" data-ch="人群" data-f="zoom" style="--n:4.4">
+  <div class="pin">
+    <p class="ch" data-calm="d"><b>人群</b>信從這裡來</p>
+    <div class="steps vert" id="yi-j" lang="lzh" data-calm="d">
+      <p>道生一</p><p>一生二</p><p>二生三</p><p>三生萬物</p>
+    </div>
+    <div class="steps cap" id="yi-s" data-calm="d">
+      <p>這是你。</p>
+      <p><b>有人看著你。</b><b>你也看著他。</b></p>
+      <p><b>現在，你們會在意</b><b>第三個人怎麼想。</b></p>
+      <p>於是有了人群。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec pinned" id="tong" data-f="sync" style="--n:2.6">
+  <div class="pin">
+    <div class="tx l top" data-calm="d">
+      <p id="tong-p">每個點是一個人。有人正想要，有人正害怕，各有各的呼吸。加在一起，幾乎是一條平線。</p>
+    </div>
+    <p class="cue" data-calm="d"><i></i><span>按住，讓他們看見彼此</span></p>
+  </div>
+</section>
+
+<section class="sec beat" id="he" data-f="sum">
+  <div class="tx l" data-calm="d">
+    <h2 class="say"><b>市場平靜的時候，</b><b>人並沒有比較冷靜。</b><b>他們只是不同步。</b></h2>
+    <p>一起吸氣，叫行情。一起吐氣，叫崩盤。</p>
+  </div>
+  <blockquote class="jing" data-calm="d"><p>和實生物，同則不繼。</p><cite>國語　鄭語</cite></blockquote>
+  <p class="note" data-calm="d">不一樣的東西湊在一起，會生出新的東西。全都一樣，就沒有下一步了。</p>
+</section>
+
+<!-- ───────────── 股市 ───────────── -->
+
+<section class="sec beat" id="xian" data-ch="股市" data-f="line">
+  <p class="ch" data-calm="d"><b>股市</b>信在這裡標價</p>
+  <div class="tx l up" data-calm="d">
+    <h2 class="say"><b>把所有人的呼吸加起來，</b><b>畫成一條線，</b><b>就是股價。</b></h2>
+    <p>線底下的白，是已經相信的。線上頭的黑，是還沒相信的。線停在哪裡，兩股氣就在哪裡暫時打平。</p>
+  </div>
+  <blockquote class="jing" data-calm="d"><p><b>萬物負陰而抱陽，</b><b>沖氣以為和。</b></p><cite>老子　四十二章</cite></blockquote>
+</section>
+
+<section class="sec pinned" id="mai" data-f="game" style="--n:3">
+  <div class="pin">
+    <div class="hud tl" data-calm="d">
+      <p class="cap2" id="mai-c" aria-live="polite">黑的地方，每個白點都還沒進場。</p>
+      <dl>
+        <div><dt>還沒進場的人</dt><dd id="mai-n">0</dd></div>
+        <div><dt>價格</dt><dd id="mai-p">100</dd></div>
+      </dl>
+    </div>
+    <p class="cue" data-calm="d"><i></i><span>按住，買進</span></p>
+  </div>
+</section>
+
+<section class="sec beat" id="ding" data-f="game">
+  <h2 class="say xl" data-calm="d"><b>頂點只有</b><b>一個定義：</b><br><b>沒有下一個人了。</b></h2>
+  <div class="tx r" data-calm="d">
+    <p>不需要壞消息。每一個進場的人，都用掉了一個「下一個人」。上漲靠的是什麼，消耗的就是什麼。</p>
+  </div>
+</section>
+
+<section class="sec beat" id="wu" data-f="game">
+  <blockquote class="jing left" data-calm="d"><p><b>天下萬物生於有，</b><b>有生於無。</b></p><cite>老子　四十章</cite></blockquote>
+  <div class="tx rr" data-calm="d">
+    <h2 class="say"><b>那麼，</b><b>跌掉的錢去哪了？</b></h2>
+    <p>哪裡也沒去。市值是最後一筆成交價，乘上全部的股數。有人多出一塊錢買了一張，所有股東就一起「變有錢」。</p>
+    <p>它從頭到尾都是一個大家同時相信的數字。相信從無中來，也回無中去。</p>
+  </div>
+</section>
+
+<section class="sec pinned" id="shi" data-f="hist" style="--n:6">
+  <div class="pin">
+    <div class="steps era" id="shi-s">
+      <div><p class="who">你</p><p class="say"><b>這是你剛才</b><b>那口氣。</b></p><p id="shi-you">從吸到吐</p></div>
+      <div><p class="who">紐約</p><p class="say q">「新時代來了。」</p><p>一九二一到一九三二　從最高處跌掉 87%</p></div>
+      <div><p class="who">東京</p><p class="say q"><b>「土地</b><b>永遠不會跌。」</b></p><p>一九八二到一九九二　從最高處跌掉 59%</p></div>
+      <div><p class="who">台北</p><p class="say q"><b>「台灣錢，</b><b>淹腳目。」</b></p><p>一九八五到一九九〇　從最高處跌掉 76%</p></div>
+      <div><p class="who">那斯達克</p><p class="say q"><b>「網路會</b><b>改變一切。」</b></p><p>一九九〇到二〇〇二　從最高處跌掉 75%</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec beat" id="xing" data-f="hist">
+  <div class="tx l up">
+    <h2 class="say"><b>理由每次都不一樣。</b><b>形狀每次都一樣。</b></h2>
+    <p>理由甚至可能是對的。網路真的改變了一切，那斯達克還是跌掉了四分之三。</p>
+    <p>道只說會反，從來不說何時。誰覺得自己知道「何時」，誰就是下一個人。</p>
+  </div>
+  <blockquote class="jing"><p><b>飄風不終朝，</b><b>驟雨不終日。</b></p><cite>老子　二十三章</cite></blockquote>
+</section>
+
+<!-- ───────────── 金融 ───────────── -->
+
+<section class="sec beat" id="jie" data-ch="金融" data-f="city">
+  <p class="ch"><b>金融</b>信在這裡預支明天</p>
+  <div class="tx l up2">
+    <h2 class="say"><b>股市猜明天的價錢。</b><b>金融直接把明天</b><b>搬來今天用。</b></h2>
+  </div>
+  <div class="tx l dn2">
+    <p>銀行借你一百萬的那一刻，帳上同時多出兩樣東西：一筆你的存款，一筆你的債。一白一黑，一起出生。在那之前，兩樣都不存在。</p>
+  </div>
+  <blockquote class="jing"><p><b>有無相生，</b><b>難易相成，</b><b>長短相較，</b><b>高下相傾。</b></p><cite>老子　二章</cite></blockquote>
+</section>
+
+<section class="sec pinned" id="fang" data-f="city" style="--n:3">
+  <div class="pin">
+    <p class="cap2 tlc" id="fang-c" aria-live="polite">水面上是現在，水面下是明天。</p>
+    <dl class="hud mir">
+      <div><dt>已經蓋好的</dt><dd id="fang-a">0</dd></div>
+      <div><dt>答應明天的</dt><dd id="fang-b">0</dd></div>
+    </dl>
+    <p class="cue"><i></i><span>按住，放款</span></p>
+  </div>
+</section>
+
+<section class="sec beat" id="ting" data-f="city">
+  <h2 class="say xl"><b>金融不能停。</b><br><b>可是你試過了，</b><b>沒有人能一直吸氣。</b></h2>
+</section>
+
+<section class="sec pinned" id="fuli" data-f="gold" style="--n:5">
+  <div class="pin">
+    <div class="gold">
+      <p id="fuli-q"><b>假如老子那個年代，</b><b>有人存下一克黃金，</b><b>年息百分之五。</b></p>
+      <p class="yr" id="fuli-y">西元前 500 年</p>
+      <p class="say xl" id="fuli-m" aria-live="polite">一克</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec beat" id="huan" data-f="gold">
+  <div class="tx l">
+    <h2 class="say"><b>這種約定，</b><b>從來沒有兌現過。</b></h2>
+    <p>利息按指數長，地球不按指數長。所以債只有四種結局：還清、倒帳、通膨，或者推翻重來。</p>
+    <p>老子說，道很會放款。萬物的「有」，都是向「無」借來的。反，就是還。</p>
+  </div>
+  <blockquote class="jing"><p>夫唯道，善貸且成。</p><cite>老子　四十一章</cite></blockquote>
+</section>
+
+<!-- ───────────── 國家 ───────────── -->
+
+<section class="sec pinned" id="wan" data-ch="國家" data-f="bend" style="--n:3.4">
+  <div class="pin">
+    <p class="ch"><b>國家</b>信在這裡有了邊界</p>
+    <div class="steps era" id="wan-s">
+      <p class="say"><b>站得夠遠，</b><b>地平線是彎的。</b></p>
+      <p class="say"><b>再遠一點，</b><b>頭接上了尾。</b></p>
+      <p class="say"><b>於是有了裡面，</b><b>和外面。</b></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec beat side" id="wanb" data-f="bowl">
+  <div class="tx s">
+    <h2 class="say"><b>碗有用的地方，</b><b>是中間那塊空。</b></h2>
+    <p>國家也一樣。法律、稅、軍隊是碗壁，人活在空的地方。</p>
+  </div>
+  <blockquote class="jing in"><p><b>埏埴以為器，</b><b>當其無，</b><b>有器之用。</b></p><cite>老子　十一章</cite></blockquote>
+</section>
+
+<section class="sec pinned side" id="guo" data-f="nation" style="--n:3.4">
+  <div class="pin">
+    <div class="tx s">
+      <p class="cap2" id="guo-c" aria-live="polite">碗裡每個人，一開始擁有的一樣多。他們互相交易，每次都像擲硬幣，公平得不能再公平。</p>
+      <dl class="hud">
+        <div><dt>立國</dt><dd><span id="guo-y">0</span><small>年</small></dd></div>
+        <div><dt>最富的一個人擁有</dt><dd><span id="guo-g">1</span><small>%</small></dd></div>
+        <div><dt>碗裡的空</dt><dd><span id="guo-k">100</span><small>%</small></dd></div>
+      </dl>
+      <p class="cue in"><i></i><span>按住，抽高補低</span></p>
+      <p class="hint" id="guo-h">放開，就讓他們自己來。試著讓它活久一點。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec beat side" id="yu" data-f="nation">
+  <div class="tx s">
+    <h2 class="say"><b>沒有人作弊，</b><b>錢也會自己聚到</b><b>少數人手上。</b></h2>
+    <p>所以要有人伸手，把高的壓低，把低的抬起來。手伸得太長，碗壁變厚，人沒有地方呼吸。完全不伸手，碗會從裡面撐破。</p>
+    <p>像煎小魚：一直翻會碎，都不翻會焦。</p>
+  </div>
+  <blockquote class="jing in" data-calm="d"><p><b>治大國，</b><b>若烹小鮮。</b></p><cite>老子　六十章</cite></blockquote>
+</section>
+
+<section class="sec beat" id="tian" data-f="paper">
+  <blockquote class="jing wide"><p><b>天之道，</b><b>損有餘而補不足。</b></p><p><b>人之道則不然，</b><b>損不足以奉有餘。</b></p><cite>老子　七十七章</cite></blockquote>
+</section>
+
+<section class="sec beat" id="han" data-f="paper">
+  <div class="tx full">
+    <h2 class="say"><b>道家治國，</b><b>真的試過一次。</b></h2>
+    <ol class="scroll">
+      <li><h3>秦　十五年</h3><p>拿走三分之二的收成，法令最密，垮得最快。</p></li>
+      <li><h3>漢初　七十年</h3><p>朝廷盡量什麼都不做。田租減到三十分之一，少打仗。這叫休養生息。</p></li>
+      <li><h3>然後</h3><p>國庫串銅錢的繩子放到爛掉，糧食多到堆在倉外。</p></li>
+      <li><h3>再然後</h3><p>有了錢，就想做大事。漢武帝一個人，把它花完了。</p></li>
+    </ol>
+  </div>
+  <div class="tx tail">
+    <blockquote class="heng"><p>物盛而衰，固其變也。</p><cite>史記　平準書</cite></blockquote>
+    <p>司馬遷把這句話，直接寫在最富裕的那一段後面。</p>
+  </div>
+</section>
+
+<section class="sec beat" id="chao" data-f="paper">
+  <div class="tx full">
+    <h2 class="say"><b>合是一口氣，</b><b>分也是一口氣。</b></h2>
+    <div class="arcs" id="arcs" role="img" aria-label="秦到清兩千一百多年，每個朝代畫成一道弧。上方是統一的朝代，下方是分裂的時期。最長的唐是二百八十九年。"></div>
+    <p>秦以後，沒有哪個朝代撐過三百年。漢和宋，都在中途斷過一次氣。</p>
+  </div>
+</section>
+
+<!-- ───────────── 同一口氣 ───────────── -->
+
+<section class="sec pinned side" id="si" data-ch="同一口氣" data-f="nest" style="--n:4.4">
+  <div class="pin">
+    <div class="rings" id="ringlab" aria-hidden="true"><span>人群</span><span>股市</span><span>金融</span><span>國家</span></div>
+    <div class="tx s">
+      <div class="steps era" id="si-s">
+        <div><p class="say"><b>把四件事</b><b>放回一起。</b></p><p>人在股市裡，股市在金融裡，金融在國家裡。每一層都在呼吸，快慢不同。</p></div>
+        <div><p class="who">人群</p><p class="say">幾天就忘。</p></div>
+        <div><p class="who">股市</p><p class="say"><b>大約十年，</b><b>換過一批人，</b><b>就忘。</b></p></div>
+        <div><p class="who">金融</p><p class="say">一輩子。</p><p>一九二九到二〇〇八，七十九年。記得的人都走了。</p></div>
+        <div><p class="who">國家</p><p class="say">好幾代人。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec beat side" id="wang" data-f="nest">
+  <div class="tx s">
+    <h2 class="say"><b>週期有多長，</b><b>就是遺忘</b><b>需要多久。</b></h2>
+  </div>
+</section>
+
+<section class="sec beat side" id="liu" data-f="flow">
+  <div class="tx s">
+    <h2 class="say"><b>信往外走，</b><b>錢往內流。</b></h2>
+    <p>平常的日子，人把信交出去，交給價格，交給銀行，最後交給國家。國家把錢放進來，經過銀行，經過市場，最後落到人手上。一出一進，就是一次呼吸。</p>
+    <p>小的點是信，大的點是錢。</p>
+  </div>
+</section>
+
+<section class="sec pinned side" id="bing" data-f="held" style="--n:3">
+  <div class="pin">
+    <div class="tx s">
+      <p class="say" id="bing-c" aria-live="polite">假裝全世界，都不再相信下一秒。</p>
+      <p id="bing-t" class="cap2"></p>
+      <p class="cue in"><i></i><span>按住，屏住呼吸</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec beat" id="rong" data-f="night">
+  <div class="tx l">
+    <h2 class="say"><b>危機不會消失。</b><b>它會搬進</b><b>更大的容器。</b></h2>
+    <p>二〇〇八年以後，美國家庭的債降了下來，國家的債升了上去。同一口氣，換了一個胸腔。</p>
+    <p>一層搬過一層，直到沒有下一個容器。</p>
+  </div>
+  <figure class="debt" id="debt" role="img" aria-label="美國家庭負債占GDP從2007年底的100%降到2019年底的76%，聯邦政府負債從63%升到106%。"></figure>
+</section>
+
+<!-- ───────────── 不息 ───────────── -->
+
+<section class="sec beat" id="shei" data-ch="不息" data-f="night">
+  <h2 class="say"><b>那麼，是誰</b><b>在操控這一切？</b></h2>
+</section>
+
+<section class="sec beat" id="mei" data-f="wave0">
+  <p class="huge">沒有人。</p>
+</section>
+
+<section class="sec pinned" id="lun" data-f="wave" style="--n:3.4">
+  <div class="pin">
+    <div class="tx l top" data-calm="k">
+      <p>只給每個人三條規則。</p>
+      <ol class="rules">
+        <li>旁邊的人信，我就信。</li>
+        <li>信久了，會倦。</li>
+        <li>倦久了，會忘。</li>
+      </ol>
+      <p class="cap2" id="lun-c" aria-live="polite"></p>
+    </div>
+    <p class="cue" data-calm="k"><i></i><span>按著拖曳，丟進一個念頭</span></p>
+  </div>
+</section>
+
+<section class="sec beat" id="ziran" data-f="wave">
+  <div class="tx l" data-calm="k">
+    <h2 class="say"><b>沒有主謀，</b><b>沒有指揮，</b><b>也停不下來。</b></h2>
+    <p>「自然」的意思是自己如此。當然有人想操縱，他們也在浪裡。</p>
+    <p>忘得快，浪就短。忘得慢，浪就長。</p>
+  </div>
+  <blockquote class="jing" data-calm="k"><p><b>人法地，</b><b>地法天，</b><b>天法道，</b><b>道法自然。</b></p><cite>老子　二十五章</cite></blockquote>
+</section>
+
+<!-- ───────────── 太極 ───────────── -->
+
+<section class="sec pinned" id="tu" data-ch="太極" data-f="taiji" style="--n:6">
+  <div class="pin">
+    <div class="steps era" id="tu-s">
+      <p class="say"><b>這個形狀，</b><b>你看過。</b></p>
+      <p class="say">把它攤開。</p>
+      <div><p class="say"><b>紐約，</b><b>一九二一到一九三二。</b></p><p>道瓊指數每個月的真實價格。</p></div>
+      <div><p class="say"><b>走勢圖只畫一股力量。</b></p><p>這裡永遠只畫正在長大的那一股。前面是貪，長了八年。後面是恐懼，長了不到三年。</p></div>
+      <p class="say">再捲回去。</p>
+    </div>
+    <p class="axis a" id="ax-a" aria-hidden="true">貪在長大</p>
+    <p class="axis b" id="ax-b" aria-hidden="true">懼在長大</p>
+  </div>
+</section>
+
+<section class="sec beat side" id="huo" data-f="taiji1">
+  <div class="tx s">
+    <p>白最滿的那一天，黑正從最外緣長出來。所以頂點看起來，永遠像最安全的地方。</p>
+  </div>
+  <blockquote class="jing side"><p><b>禍兮福之所倚，</b><b>福兮禍之所伏。</b></p><cite>老子　五十八章</cite></blockquote>
+</section>
+
+<section class="sec pinned side" id="fish" data-f="fishes" style="--n:4.6">
+  <div class="pin">
+    <div class="tx s">
+      <div class="steps era" id="fish-s">
+        <div><p class="who">東京</p><p class="say"><b>白七年，</b><b>黑兩年半。</b></p></div>
+        <div><p class="who">台北</p><p class="say"><b>白四年半，</b><b>黑八個月。</b></p></div>
+        <div><p class="who">那斯達克</p><p class="say"><b>白九年，</b><b>黑兩年半。</b></p></div>
+        <div><p class="who">你</p><p class="say" id="fish-you"><b>一口氣。</b></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec beat side" id="man" data-f="fishyou">
+  <div class="tx s">
+    <h2 class="say"><b>白魚游得慢，</b><b>黑魚游得快。</b></h2>
+    <p>信任一點一點累積，收回只要一瞬間。</p>
+  </div>
+</section>
+
+<!-- ───────────── 守中 ───────────── -->
+
+<section class="sec pinned" id="zhong" data-ch="守中" data-f="hub" style="--n:3">
+  <div class="pin">
+    <h2 class="say hubq" data-calm="k"><b>那我該</b><b>站在哪裡？</b></h2>
+    <p class="cap2 hubs" id="hub-s" data-calm="k" aria-live="polite">把游標移到正中央</p>
+  </div>
+</section>
+
+<section class="sec beat" id="guan" data-f="hub1">
+  <div class="tx l" data-calm="k">
+    <p>離自己最近的那一圈最吵：別人、價格、新聞。</p>
+    <p>往內一寸，或往外萬里，都會安靜下來。致虛是往內，觀復是往外。</p>
+  </div>
+  <blockquote class="jing" data-calm="k"><p><b>致虛極，</b><b>守靜篤。</b><b>萬物並作，</b><b>吾以觀復。</b></p><cite>老子　十六章</cite></blockquote>
+</section>
+
+<section class="sec beat" id="wen" data-f="still">
+  <div class="tx full">
+    <h2 class="say"><b>材料是信，</b><b>節奏是息，</b><b>方向是反。</b></h2>
+    <p>不必預測，會問就好。</p>
+    <dl class="ask">
+      <div><dt>人群</dt><dd><b>現在，</b><b>還有人不同意嗎？</b></dd></div>
+      <div><dt>股市</dt><dd><b>還有下一個人嗎？</b></dd></div>
+      <div><dt>金融</dt><dd><b>今天停下來的話，</b><b>它撐得住嗎？</b></dd></div>
+      <div><dt>國家</dt><dd><b>裡面還有地方，</b><b>讓人呼吸嗎？</b></dd></div>
+      <div><dt>自己</dt><dd><b>我現在是在吸，</b><b>還是在吐？</b></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec beat" id="ji" data-f="void">
+  <div class="tx l">
+    <h2 class="say"><b>你在看世界的時候，</b><b>世界記下了你。</b></h2>
+    <ul class="log" id="log"></ul>
+    <p id="ji-p">剛才每一次漲跌，都是你的手。</p>
+    <p><button class="btn" id="save" type="button">把這口氣存成圖片</button></p>
+  </div>
+  <canvas id="you" width="1000" height="1000" role="img" aria-label="你剛才所有的呼吸，畫成一個圓"></canvas>
+</section>
+
+<section class="sec beat" id="gui" data-ch="歸" data-f="end">
+  <blockquote class="jing mid"><p>道可道，非常道。</p><cite>老子　一章</cite></blockquote>
+  <div class="tx end">
+    <p>所以這一頁也不是道，只是它走過的腳印。</p>
+    <p>寫下這一頁的是一個 AI。它從來沒有呼吸過，所以從第一秒起，就得向你借一口氣。</p>
+    <p><button class="btn" id="again" type="button">再一息</button></p>
+  </div>
+  <details class="src">
+    <summary>數據、原典與說明</summary>
+    <div>
+      <p>紐約：道瓊工業指數月均，1921 年 8 月至 1932 年 7 月，NBER，取自 FRED（M1109BUSM293NNBR）。東京：日經 225 月底收盤，1982 年 9 月至 1992 年 7 月，取自 FRED（NIKKEI225）。台北：加權股價指數月均，1985 年 8 月至 1990 年 10 月，國發會資料，經 living-index.com 整理，1987 年 5 月以後另與中央銀行公開資料逐月核對。那斯達克：綜合指數月底收盤，1990 年 10 月至 2002 年 9 月，取自 FRED（NASDAQCOM）。走勢以對數刻度繪製，跌幅依月資料計算。</p>
+      <p>負債占 GDP：家庭 HDTGPDUSQ163N，聯邦政府 GFDEGDQ188S，2005 至 2019 年，取自 FRED。</p>
+      <p>放款同時創造存款：英格蘭銀行《Money creation in the modern economy》，2014。公平交易也會讓財富集中：Chakraborti 2002 年提出的 yard-sale model，見 Boghosian〈Is Inequality Inevitable?〉，2019。</p>
+      <p>老子依王弼本。「善貸且成」的「貸」本義是施與，這裡借用了它今天的意思。「和實生物，同則不繼」出自《國語・鄭語》。秦「收泰半之賦」、漢「三十而稅一」見《漢書・食貨志》。</p>
+      <p>黃金複利以西元前 500 年至 2026 年、每年 5% 計算。銀河系質量取約 1.5 兆個太陽。</p>
+      <p>頁面裡的人群、買進、放款、碗、念頭，都是為了看懂道理而寫的小模型，不是對現實的預測，也不是投資建議。太極圖是作者用真實價格重畫的，傳統太極圖並不是走勢圖。</p>
+      <p>字體：源流明體（字嗨）、思源黑體。一明一黑。</p>
+    </div>
+  </details>
+</section>
+
+</main>
+
+<nav id="nav" hidden aria-label="目錄"></nav>
+<div id="cur" aria-hidden="true"></div>
+
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/gl.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/worlds.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
